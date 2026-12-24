@@ -1,0 +1,4 @@
+services:
+    example-cuda-cmake:
+        build: .
+        image: example-cuda-cmake
